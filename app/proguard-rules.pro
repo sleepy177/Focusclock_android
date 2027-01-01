@@ -1,0 +1,1 @@
+-keep class com.focusclock.android.data.** { *; }
