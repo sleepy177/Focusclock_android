@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">自律钟</string>
+    <string name="focus_channel_name">专注实时状态</string>
+    <string name="focus_channel_desc">在通知栏持续显示当前专注倒计时/正计时与任务进度</string>
+    <string name="widget_desc">实时显示当前专注任务、倒计时与进度</string>
+</resources>
